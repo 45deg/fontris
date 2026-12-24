@@ -1,0 +1,9 @@
+work/
+__pycache__/
+.ruff_cache/
+.venv/
+.DS_Store
+node_modules/
+
+/Fontris.ttf
+/site/
